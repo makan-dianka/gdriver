@@ -1,6 +1,24 @@
 #!/home/makan/Projects/web/repositories/gdriver/.venv/bin/python
+#^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+# Change the executable if this program has just been used in a 
+# machine other than ---> makan
 
 import gsheets
+import os
+
+executable = os.path.exists('/home/makan/Projects/web/repositories/gdriver/.venv/bin/python')
+if not executable:
+    print(
+    """
+    +++++++++++++++++++++++++++++
+    The executable does not exist. 
+    Please update it in the file or run this program via python : 
+
+    python gdriver.py
+    +++++++++++++++++
+    """
+    )
+    exit()
 
 def user_input():
     print("""
