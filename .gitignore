@@ -1,0 +1,7 @@
+.venv
+.env
+conf.json
+gdriver_secret_key.json
+
+
+__pycache__
